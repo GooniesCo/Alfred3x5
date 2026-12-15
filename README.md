@@ -12,7 +12,7 @@ Alfred 3×5는 문서, 일정, 이벤트를 한곳에 정리해 두는 업무 �
 - **3×5 구조로 정리하는 업무 맥락:** 문서, 일정, 이벤트를 과거·현재·미래의 시간축과 기간·관계·프로젝트·자원·주제의 다섯 분류축으로 정리해 필요한 기록을 빠르게 찾고 연결합니다.
 - **선택한 보관함만 여는 AI 접근과 PC 로컬 연동:** 서버 보관함는 승인한 대상과 권한 범위 안에서만 외부 AI에 연결하며, Windows 앱의 PC 로컬 보관함는 별도 로그인 없이 같은 PC의 호환 AI 앱과 직접 연동할 수 있습니다.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./docs/images/alfred-banner-dark.svg"><img src="./docs/images/alfred-banner-light.svg" alt="Alfred 3×5 브랜드 배너 — Bring Your Own Memory" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./docs/images/alfred-banner-dark.png"><img src="./docs/images/alfred-banner-light.png" alt="Alfred 3×5 브랜드 배너 — Bring Your Own Memory" width="100%"></picture>
 
 <picture><source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="./docs/images/dashboard-ko-phone-present-dark.png"><source media="(max-width: 540px) and (prefers-color-scheme: light)" srcset="./docs/images/dashboard-ko-phone-present-light.png"><source media="(prefers-color-scheme: dark)" srcset="./docs/images/dashboard-ko-pc-present-dark.png"><img src="./docs/images/dashboard-ko-pc-present-light.png" alt="Alfred 3×5 현재 대시보드 화면" width="100%"></picture>
 
