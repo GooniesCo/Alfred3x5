@@ -12,7 +12,7 @@ Alfred 3×5 is an archive for work records including documents, schedules, and e
 - **Organize context with the 3×5 structure:** Arrange documents, schedules, and events across Past, Present, and Future along Period, Relationship, Project, Resource, and Topic so related context stays easy to locate.
 - **Selective AI access with a same-PC local option:** Server archives connect to external AI only within the archives, roles, and scopes you approve, while a PC-local archive in the Windows app can connect directly to compatible AI apps on the same PC without signing in.
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="./docs/images/alfred-banner-dark.svg"><img src="./docs/images/alfred-banner-light.svg" alt="Alfred 3×5 brand banner — Bring Your Own Memory" width="100%"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="./docs/images/alfred-banner-dark.png"><img src="./docs/images/alfred-banner-light.png" alt="Alfred 3×5 brand banner — Bring Your Own Memory" width="100%"></picture>
 
 <picture><source media="(max-width: 540px) and (prefers-color-scheme: dark)" srcset="./docs/images/dashboard-en-phone-present-dark.png"><source media="(max-width: 540px) and (prefers-color-scheme: light)" srcset="./docs/images/dashboard-en-phone-present-light.png"><source media="(prefers-color-scheme: dark)" srcset="./docs/images/dashboard-en-pc-present-dark.png"><img src="./docs/images/dashboard-en-pc-present-light.png" alt="Alfred 3×5 Present dashboard view" width="100%"></picture>
 
