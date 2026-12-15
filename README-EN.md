@@ -182,8 +182,8 @@ View current plans and terms on the [Alfred 3×5 pricing page](https://alfred3x5
 
 This repository contains only public documentation, introduction materials, and images for Alfred 3×5. Product source code is not included.
 
-Alfred 3×5 is developed and operated by [Goonies Corp.](https://goonies.kr).
+Alfred 3×5 is developed and operated by [GOONIES](https://goonies.kr).
 
-© GOONIES (Goonies Corp.). All rights reserved.
+© GOONIES. All rights reserved.
 
-<p align="center"><a href="https://github.com/GooniesCo"><img src="./docs/images/goonies-logo.png" alt="Goonies Corp. GitHub organization logo" width="128"></a></p>
+<p align="center"><a href="https://github.com/GooniesCo"><img src="./docs/images/goonies-logo.png" alt="GOONIES GitHub organization logo" width="128"></a></p>
