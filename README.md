@@ -184,6 +184,6 @@ Alfred 3×5는 기록을 **과거·현재·미래**의 세 시간축과 **기간
 
 Alfred 3×5는 [(주)구니스](https://goonies.kr)에서 개발하고 운영합니다.
 
-© GOONIES (Goonies Corp.). 모든 권리 보유.
+© GOONIES. 모든 권리 보유.
 
 <p align="center"><a href="https://github.com/GooniesCo"><img src="./docs/images/goonies-logo.png" alt="(주)구니스 GitHub 조직 로고" width="128"></a></p>
